@@ -1,0 +1,1 @@
+import{E as e}from"./index-X01p0BNi.js";var{PropsProvider:t,withContext:n}=e({key:`badge`}),r=n(`span`);export{r as t};

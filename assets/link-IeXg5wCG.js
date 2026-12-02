@@ -1,0 +1,1 @@
+import{E as e}from"./index-X01p0BNi.js";var{withContext:t,PropsProvider:n}=e({key:`link`}),r=t(`a`);export{r as t};
